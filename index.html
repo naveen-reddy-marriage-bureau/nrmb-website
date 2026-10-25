@@ -1053,21 +1053,39 @@ html[lang=te] .feat-title{font-size:18px;line-height:1.7}html[lang=te] .feat-tex
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 @media(max-width:768px){.hero-photo{background-image:url('/Assets/Temple-opening-mobile.webp')!important}}
 </style><!-- ORIGINAL DESIGN RESTORATION:END -->
+
+
+
+
+
+
 <!-- LANGUAGE TOGGLE POLISH:BEGIN --><style>
 nav.navbar .restored-language{position:relative;display:flex;flex:0 0 auto;width:144px;box-sizing:border-box;gap:0;padding:0;border:1px solid #DDD2C3;border-radius:999px;background:#F5F1EB;box-shadow:inset 0 1px 2px rgba(68,35,27,.045);isolation:isolate}
-nav.navbar .restored-language::before{content:'';position:absolute;inset:3px auto 3px 3px;width:calc(50% - 3px);border-radius:999px;background:#7B1F2E;box-shadow:0 2px 5px rgba(87,21,37,.14);transform:translateX(0);transition:transform 320ms cubic-bezier(.22,1,.36,1);pointer-events:none;z-index:-1}
-nav.navbar .restored-language:has(button[data-site-language=te][aria-pressed=true])::before{transform:translateX(100%)}
-nav.navbar .restored-language button{position:relative;flex:1;min-width:0;min-height:44px;box-sizing:border-box;padding:0 9px;border:0;border-radius:999px;background:transparent;color:#624B43;box-shadow:none;font:600 12px/1.4 Arial,sans-serif;letter-spacing:0;text-align:center;cursor:pointer;transition:opacity 180ms,transform 180ms}
+nav.navbar .restored-language .language-thumb{position:absolute;inset:3px auto 3px 3px;width:calc(50% - 6px);border-radius:999px;background:#7B1F2E;box-shadow:0 2px 5px rgba(87,21,37,.14);transform:translateX(0);transition:transform 520ms cubic-bezier(.34,1.2,.4,1);pointer-events:none;z-index:0;will-change:transform}
+nav.navbar .restored-language[data-language=te] .language-thumb{transform:translateX(calc(100% + 6px))}
+nav.navbar .restored-language button{position:relative;z-index:1;flex:1;min-width:0;min-height:44px;box-sizing:border-box;padding:0 9px;border:0;border-radius:999px;background:transparent;color:#624B43;box-shadow:none;font:600 12px/1.4 Arial,sans-serif;letter-spacing:0;text-align:center;cursor:pointer;transition:opacity 180ms,transform 180ms}
+nav.navbar .restored-language button[lang=en],nav.navbar .restored-language button[lang=en] *{font-family:Arial,sans-serif!important}
+nav.navbar .restored-language button *{font-size:inherit!important;font-weight:inherit!important;line-height:inherit!important;letter-spacing:inherit!important}
 nav.navbar .restored-language button[lang=te]{font-family:'Noto Sans Telugu',sans-serif!important;font-size:12px;line-height:1.5;padding-top:3px}
 html[lang=te] nav.navbar .restored-language button[lang=en]{font-family:Arial,sans-serif!important}
+nav.navbar .restored-language button[lang=te] *{font-family:'Noto Sans Telugu',sans-serif!important}
+.navbar .nb-main,.navbar .nb-main *{font-family:'Cormorant Garamond',serif!important;letter-spacing:.02em!important}
+.navbar .nb-sub,.navbar .nb-sub *{font-family:'Josefin Sans','Noto Sans Telugu',sans-serif!important;letter-spacing:.18em!important}
+.navbar .nav-brand-text{width:315px;max-width:315px}
+.navbar .nb-main{height:1.18em;line-height:1.18}
+.navbar .nb-sub{height:1.5em;line-height:1.5}
+html[lang] .hero-brand,html[lang] .hero-brand *{font-family:'Cinzel','Noto Sans Telugu',serif!important}
+html[lang] .hero-brand [data-i18n]{letter-spacing:inherit!important}
+html[lang] .hero-brand{line-height:1.05;letter-spacing:.1em!important;font-size:clamp(2.4rem,5vw,4rem)}
+html[lang] .hero-brand .hb-sub{letter-spacing:.62em!important}
 nav.navbar .restored-language button[aria-pressed=true]{background:transparent;color:#FFF9F3;box-shadow:none}
 nav.navbar .restored-language button:hover{opacity:.8}
 nav.navbar .restored-language button:active{transform:scale(.96)}
 nav.navbar .restored-language button:focus-visible{outline:2px solid #A8792F;outline-offset:3px}
 .navbar .mob-hamburger span{transition:transform 300ms cubic-bezier(.22,1,.36,1),opacity 200ms ease}
 .navbar .mob-hamburger:active{transform:scale(.94)}
-@media(max-width:768px){nav.navbar .restored-language{width:112px}nav.navbar .restored-language button{padding-inline:5px;font-size:11px}nav.navbar .restored-language button[lang=te]{font-size:11px}}
-@media(prefers-reduced-motion:reduce){nav.navbar .restored-language::before,nav.navbar .restored-language button,.navbar .mob-hamburger span{transition:none}}
+@media(max-width:768px){nav.navbar .restored-language{width:112px}nav.navbar .restored-language button{padding-inline:5px;font-size:11px}nav.navbar .restored-language button[lang=te]{font-size:11px}.navbar .nav-brand-text{width:142px;max-width:142px;height:58px;display:flex;flex-direction:column;justify-content:center}.navbar .nb-main{height:2.36em;line-height:1.18;flex:none}.navbar .nb-sub{height:3em;line-height:1.5;flex:none}.navbar .nb-sub,.navbar .nb-sub *{letter-spacing:.14em!important}html[lang] .hero-brand{letter-spacing:.06em!important}html[lang] .hero-brand .hb-sub{letter-spacing:.42em!important}}
+@media(prefers-reduced-motion:reduce){nav.navbar .restored-language .language-thumb,nav.navbar .restored-language button,.navbar .mob-hamburger span{transition:none}}
 </style><!-- LANGUAGE TOGGLE POLISH:END -->
 </head>
 <body>
@@ -1170,7 +1188,7 @@ checkCookieConsent();
     <button class="nav-link" id="nlStories" onclick="showPage('pgStories');setNL('nlStories')" aria-label="Happy Stories">Happy Stories</button>
     <button class="nav-link" id="nlContact" onclick="showPage('pgContact');setNL('nlContact')" aria-label="Contact">Contact</button>
   </div>
-  <div class="restored-language" role="group" aria-label="Website language"><button type="button" data-site-language="en" aria-pressed="true" lang="en">English</button><button type="button" data-site-language="te" aria-pressed="false" lang="te">తెలుగు</button></div><button class="mob-hamburger" id="mobMenuBtn" aria-label="Menu" onclick="toggleMobMenu()">
+  <div class="restored-language" role="group" aria-label="Website language" data-language="en"><span class="language-thumb" aria-hidden="true"></span><button type="button" data-site-language="en" aria-pressed="true" lang="en">English</button><button type="button" data-site-language="te" aria-pressed="false" lang="te">తెలుగు</button></div><button class="mob-hamburger" id="mobMenuBtn" aria-label="Menu" onclick="toggleMobMenu()">
     <span></span><span></span><span></span>
   </button>
 </nav>
@@ -1814,6 +1832,7 @@ document.addEventListener('DOMContentLoaded',function(){syncOfficeContact(null);
   const leafKeys=new Map(Object.entries(base.en).map(function(entry){return [entry[1],entry[0]];}));
   window.setSiteLanguage = function(language){
     const lang = language === 'te' ? 'te' : 'en';
+    document.querySelectorAll('.restored-language').forEach(function(group){group.dataset.language=lang;});
     document.documentElement.lang = lang;
     // Label the existing branch/support text nodes without disturbing links,
     // icons, addresses or the dynamically rendered branch-detail template.
