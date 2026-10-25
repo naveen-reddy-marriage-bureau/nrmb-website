@@ -66,10 +66,6 @@
 # 3. Explicitly public files (must stay last so they win)
 # Images used by the public pages
 !/Assets/Logo-transparent.webp
-!/Assets/Temple.png
-!/Assets/Temple-hero.webp
-!/Assets/Temple-hero-mobile.webp
-!/Assets/Doodle.webp
 # Pages
 !/index.html
 !/privacy-policy.html
@@ -92,9 +88,6 @@
 !/vercel.json
 
 !/Assets/site-logo.jpg
-!/Assets/site-doodle.jpg
-!/Assets/Temple-opening-mobile.webp
-!/Assets/Temple-opening-desktop.webp
 
 # Company logo and search/browser icons
 !/favicon.ico
@@ -106,4 +99,3 @@
 !/reddy-matrimony-hyderabad.html
 !/reddy-matrimony-andhra-pradesh.html
 !/nri-reddy-matrimony.html
-!/Assets/editorial-wedding-v1.webp
