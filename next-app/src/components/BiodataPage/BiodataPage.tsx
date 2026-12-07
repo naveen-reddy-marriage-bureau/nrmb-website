@@ -199,7 +199,7 @@ export default function BiodataPage({ uid, desktop = false }: { uid: string; des
           <span className={s.addrRed}>Corporate office:</span>{' '}
           <span className={s.addrBlue}>Somajiguda,</span>&nbsp;
           <span className={s.addrRed}>Branches:</span>{' '}
-          <span className={s.addrBlack}>Kothapet, Warangal, Karimnagar</span>
+          <span className={s.addrBlack}>Kothapet, Warangal, Karimnagar, Kokapet</span>
         </div>
 
         {/* ── Personal ── */}

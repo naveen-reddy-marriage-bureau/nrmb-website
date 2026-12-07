@@ -89,6 +89,31 @@ const BRANCHES = [
       </svg>
     ),
   },
+  {
+    id: 'kkp',
+    city: 'Kokapet',
+    state: 'Hyderabad · New branch, opens 13 December 2026',
+    // Full address, branch phone and Maps link to be added once the Google Maps listing is public.
+    address: 'Kokapet, Hyderabad. Full address coming soon. Please call the bureau before visiting.',
+    phone: '+91 88976 66222',
+    mapsUrl: '',
+    isNew: true,
+    svgContent: (
+      <svg viewBox="0 0 220 130" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax meet" className={s.branchSvg}>
+        <defs><linearGradient id="bsky5" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stopColor="#FFF8E7"/><stop offset="100%" stopColor="#F8E9D2"/></linearGradient></defs>
+        <rect width="220" height="130" fill="url(#bsky5)"/>
+        <circle cx="168" cy="34" r="14" fill="rgba(212,175,55,0.35)"/>
+        <rect x="34" y="74" width="20" height="44" rx="2" fill="#9B2F40" opacity="0.7"/>
+        <rect x="58" y="50" width="24" height="68" rx="2" fill="#7B1F2E" opacity="0.88"/>
+        <rect x="86" y="30" width="26" height="88" rx="3" fill="#7B1F2E" opacity="0.95"/>
+        <path d="M86,30 L99,18 L112,30Z" fill="#B8892A"/>
+        <circle cx="99" cy="9" r="2.5" fill="#D4AF37"/>
+        <rect x="116" y="44" width="22" height="74" rx="2" fill="#9B2F40" opacity="0.85"/>
+        <rect x="142" y="62" width="26" height="56" rx="2" fill="#7B1F2E" opacity="0.8"/>
+        <rect x="172" y="80" width="16" height="38" rx="2" fill="#9B2F40" opacity="0.65"/>
+      </svg>
+    ),
+  },
 ]
 
 export default function BranchesPage({ desktop = false }: { desktop?: boolean }) {
@@ -108,6 +133,8 @@ export default function BranchesPage({ desktop = false }: { desktop?: boolean })
           <div className={s.secTag}>Serving You Throughout Telangana</div>
           <div className={s.secTitle}>Our Branch Offices</div>
           <div className={s.secSub}>
+            <strong>New:</strong> our fifth branch opens in Kokapet, Hyderabad, with a grand inauguration on 13 December 2026.
+            <br />
             All profiles registered at <em>any branch</em> are accessible through every branch.
             Visit <strong>any office</strong> regardless of where your profile was registered.
             <br /><strong>Please call the branch before visiting.</strong>
@@ -116,7 +143,12 @@ export default function BranchesPage({ desktop = false }: { desktop?: boolean })
 
         <div className={`${s.branchGrid} ${desktop ? s.branchGridDesktop : ''}`}>
           {BRANCHES.map(branch => (
-            <div key={branch.id} className={s.branchCard} onClick={() => setSelected(branch)}>
+            <div key={branch.id} className={s.branchCard} onClick={() => setSelected(branch)} style={'isNew' in branch ? { position: 'relative', borderColor: 'var(--gold)' } : undefined}>
+              {'isNew' in branch && (
+                <span style={{ position: 'absolute', top: 10, left: 10, zIndex: 2, padding: '3px 10px', borderRadius: 30, background: 'var(--crimson)', border: '1px solid var(--gold)', color: '#FDF3E0', fontFamily: "'Cinzel', serif", fontSize: '0.55rem', fontWeight: 700, letterSpacing: '0.1em', textTransform: 'uppercase' }}>
+                  New · Opens 13 Dec
+                </span>
+              )}
               {branch.svgContent}
               <div className={s.branchCity}>{branch.city}</div>
               <div className={s.branchState}>{branch.state}</div>
@@ -138,9 +170,14 @@ export default function BranchesPage({ desktop = false }: { desktop?: boolean })
               <div className={s.shRow}><span className={s.shLabel}>Address</span><span>{selected.address}</span></div>
               <div className={s.shRow}><span className={s.shLabel}>Phone</span><span><a href={`tel:${selected.phone}`} style={{ color: 'var(--crimson)', textDecoration: 'none' }}>{selected.phone}</a></span></div>
               <div className={s.shRow}><span className={s.shLabel}>Hours</span><span>Mon–Sun 10am–6:30pm<br /><em style={{ color: 'var(--gold)' }}>Tuesday: Weekly Off</em></span></div>
-              <button type="button" className={s.btnMap} onClick={() => window.open(selected.mapsUrl, '_blank')}>
-                Open in Maps →
-              </button>
+              {'isNew' in selected && (
+                <div className={s.shRow}><span className={s.shLabel}>Opening</span><span>Grand inauguration and opening on Sunday, 13 December 2026</span></div>
+              )}
+              {selected.mapsUrl && (
+                <button type="button" className={s.btnMap} onClick={() => window.open(selected.mapsUrl, '_blank')}>
+                  Open in Maps →
+                </button>
+              )}
             </div>
           </div>
         </div>

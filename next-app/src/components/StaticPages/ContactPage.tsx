@@ -5,7 +5,7 @@ import { db } from '@/lib/firebase'
 import { useAuth } from '@/lib/AuthProvider'
 import s from './static.module.css'
 
-const BRANCHES = ['Somajiguda (Main)', 'Kothapet', 'Warangal', 'Karimnagar']
+const BRANCHES = ['Somajiguda (Main)', 'Kothapet', 'Warangal', 'Karimnagar', 'Kokapet (opens 13 Dec 2026)']
 const PURPOSES = ['Profile Registration', 'Profile Review', 'Match Discussion', 'Upgrade Membership', 'Engagement Follow-up', 'General Enquiry']
 
 function isTuesday(dateStr: string): boolean {
