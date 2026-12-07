@@ -39,8 +39,8 @@ export default function AboutPage({ desktop = false }: { desktop?: boolean }) {
               is made with care and discretion. Every union we facilitate carries our name and honour.
             </p>
             <p>
-              <strong>One Network, Four Branches:</strong> All profiles registered at any branch —
-              Somajiguda, Kothapet, Warangal or Karimnagar — are accessible through every branch.
+              <strong>One Network, Five Branches:</strong> All profiles registered at any branch —
+              Somajiguda, Kothapet, Warangal, Karimnagar or our new Kokapet branch (opening 13 December 2026) — are accessible through every branch.
               Our entire member database is unified throughout Telangana.
             </p>
           </div>
