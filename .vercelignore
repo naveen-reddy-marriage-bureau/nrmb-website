@@ -110,3 +110,10 @@
 # AI-search summary and custom not-found page
 !/llms.txt
 !/404.html
+
+# Descriptive filenames for active public brand assets and backgrounds
+!/Assets/naveen-reddy-marriage-bureau-logo-transparent.webp
+!/Assets/naveen-reddy-marriage-bureau-logo.jpg
+!/Assets/naveen-reddy-marriage-bureau-logo-square.png
+!/Assets/temple-courtyard-and-stone-elephants.webp
+!/Assets/telugu-wedding-motifs-pattern.webp

@@ -64,7 +64,7 @@ def organization(branches):
     head = branches["hyd"]
     return {
         "@type": "Organization", "@id": ORG_ID, "name": NAME,
-        "url": ORIGIN + "/", "logo": ORIGIN + "/Assets/Logo-transparent.webp",
+        "url": ORIGIN + "/", "logo": ORIGIN + "/Assets/naveen-reddy-marriage-bureau-logo-transparent.webp",
         "foundingDate": "2000", "telephone": phone(head["phone"]),
         "email": head["email"],
         "sameAs": ["https://www.instagram.com/naveenreddymarriagebureau/"],
@@ -85,7 +85,7 @@ def business(b):
         "@type": "LocalBusiness", "@id": ORIGIN + b["path"] + "#business",
         "name": NAME, "url": ORIGIN + b["path"],
         "description": f"Reddy matrimony and assisted matchmaking in {area}.",
-        "image": ORIGIN + "/Assets/Logo-transparent.webp", "address": address,
+        "image": ORIGIN + "/Assets/naveen-reddy-marriage-bureau-logo-transparent.webp", "address": address,
         "telephone": phone(b["phone"]), "email": b["email"], "hasMap": b["maps"],
         "parentOrganization": {"@id": ORG_ID},
         "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": DAYS, "opens": "10:00", "closes": "18:30"}],
@@ -103,10 +103,10 @@ def metadata(title, description, path, graph):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}">
 <meta property="og:url" content="{e(url)}">
-<meta property="og:image" content="{ORIGIN}/Assets/Logo-transparent.webp">
+<meta property="og:image" content="{ORIGIN}/Assets/naveen-reddy-marriage-bureau-logo-transparent.webp">
 <meta property="og:image:alt" content="{NAME} logo">
 <meta name="twitter:card" content="summary">
-<link rel="icon" type="image/webp" href="/Assets/Logo-transparent.webp">
+<link rel="icon" type="image/webp" href="/Assets/naveen-reddy-marriage-bureau-logo-transparent.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('<', chr(92) + 'u003c')}</script>
@@ -146,7 +146,7 @@ def shell(title, description, path, content, graph, branches):
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=EB+Garamond:wght@400;500;600&amp;family=Josefin+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>{STYLE}</style></head><body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header"><a class="brand" href="/"><img src="/Assets/Logo-transparent.webp" width="48" height="48" alt=""><span>{NAME}<small>Reddy community matchmaking since 2000</small></span></a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/our-branches">Our branches</a><a href="/#pgContact">Contact</a></nav></header>
+<header class="site-header"><a class="brand" href="/"><img src="/Assets/naveen-reddy-marriage-bureau-logo-transparent.webp" width="48" height="48" alt=""><span>{NAME}<small>Reddy community matchmaking since 2000</small></span></a><nav aria-label="Main navigation"><a href="/">Home</a><a href="/our-branches">Our branches</a><a href="/#pgContact">Contact</a></nav></header>
 <main id="main">{content}</main>
 <footer class="site-footer"><p><strong>{NAME}</strong><br>Personal matchmaking for the Reddy community since 2000.</p>{branch_links(branches)}<p>For general enquiries: <a href="tel:+919848221166">+91 98482 21166</a> · <a href="mailto:naveenreddy0033@yahoo.com">naveenreddy0033@yahoo.com</a></p><div class="footer-links"><a href="/#pgContact">Contact the bureau</a><a href="/our-branches">All branch offices</a></div></footer>
 </body></html>
