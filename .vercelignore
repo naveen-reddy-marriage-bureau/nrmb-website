@@ -84,6 +84,7 @@
 !/branches/kothapet.html
 !/branches/warangal.html
 !/branches/karimnagar.html
+!/branches/kokapet.html
 # Read by Vercel for routing; Vercel does not serve vercel.json publicly
 !/vercel.json
 
@@ -105,3 +106,7 @@
 !/Assets/Doodle-private-v1.webp
 !/Assets/Temple-opening-desktop.webp
 !/Assets/Temple-opening-mobile.webp
+
+# AI-search summary and custom not-found page
+!/llms.txt
+!/404.html

@@ -11,7 +11,7 @@ from pathlib import Path
 import re
 from xml.sax.saxutils import escape as xml_escape
 
-ORIGIN = "https://www.reddyelitematrimony.com"
+ORIGIN = "https://www.naveenreddymarriagebureau.com"
 NAME = "Naveen Reddy Marriage Bureau"
 ORG_ID = ORIGIN + "/#organization"
 KEYS = {"hyd": "somajiguda", "ktp": "kothapet", "wgl": "warangal", "krm": "karimnagar"}

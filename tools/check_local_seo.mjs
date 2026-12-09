@@ -5,7 +5,7 @@ import puppeteer from 'puppeteer';
 
 const base = process.argv[2] || 'http://localhost:3000';
 const local = new URL(base).hostname === 'localhost';
-const origin = 'https://www.reddyelitematrimony.com';
+const origin = 'https://www.naveenreddymarriagebureau.com';
 const paths = ['/', '/our-branches', '/branches/somajiguda', '/branches/kothapet', '/branches/warangal', '/branches/karimnagar'];
 const browser = await puppeteer.launch({headless:true,args:['--no-sandbox']});
 const summaries = [];

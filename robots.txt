@@ -1,3 +1,13 @@
+# AI search and answer engines: allowed, so the bureau can be cited accurately
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+Disallow: /Admin/
+
 User-agent: *
 Allow: /
 Disallow: /Admin/
@@ -8,4 +18,4 @@ Disallow: /docs/
 Disallow: /Config/
 Disallow: /.tmp/
 
-Sitemap: https://www.reddyelitematrimony.com/sitemap.xml
+Sitemap: https://www.naveenreddymarriagebureau.com/sitemap.xml
