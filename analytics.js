@@ -12,6 +12,8 @@
 
   function startAnalytics() {
     if (window.location.hostname !== 'www.naveenreddymarriagebureau.com') return;
+    // Google also reads the document URL directly. Skip URLs with parameters.
+    if (window.location.search || window.location.hash) return;
     if (document.getElementById('nrmb-google-tag')) return;
 
     window[`ga-disable-${measurementId}`] = false;
