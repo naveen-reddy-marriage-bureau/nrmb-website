@@ -12,8 +12,10 @@
 
   function startAnalytics() {
     if (window.location.hostname !== 'www.naveenreddymarriagebureau.com') return;
-    // Google also reads the document URL directly. Skip URLs with parameters.
-    if (window.location.search || window.location.hash) return;
+    // Google also reads the document URL directly. Allow the homepage's fixed section IDs.
+    const publicSection = window.location.pathname === '/' &&
+      /^#pg(Home|About|Membership|Stories|Contact|Branches)$/.test(window.location.hash);
+    if (window.location.search || (window.location.hash && !publicSection)) return;
     if (document.getElementById('nrmb-google-tag')) return;
 
     window[`ga-disable-${measurementId}`] = false;
