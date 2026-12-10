@@ -17,17 +17,20 @@
     window[`ga-disable-${measurementId}`] = false;
     window.dataLayer = window.dataLayer || [];
     function gtag() { window.dataLayer.push(arguments); }
+    const pageContext = {
+      page_location: window.location.origin + window.location.pathname,
+      page_referrer: document.referrer ? new URL(document.referrer).origin : '',
+      page_title: document.title,
+    };
     gtag('js', new Date());
+    gtag('set', pageContext);
     gtag('config', measurementId, {
+      ...pageContext,
       send_page_view: false,
       allow_google_signals: false,
       allow_ad_personalization_signals: false,
     });
-    gtag('event', 'page_view', {
-      page_location: window.location.origin + window.location.pathname,
-      page_referrer: document.referrer ? new URL(document.referrer).origin : '',
-      page_title: document.title,
-    });
+    gtag('event', 'page_view', pageContext);
 
     const tag = document.createElement('script');
     tag.id = 'nrmb-google-tag';
